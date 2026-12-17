@@ -1,0 +1,4 @@
+quantdash==0.1.0
+pandas>=2.1
+pyarrow>=14
+tzdata
