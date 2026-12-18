@@ -1,5 +1,8 @@
 # QuantDash DataHub
 
+<!-- profile-summary: 批量下载行情到 SQLite，导出 CSV 或 Parquet -->
+<!-- 项目功能变更时，同步核对并更新上方的主页简介。 -->
+
 在自己的设备上建立 SQLite 行情库。Python 3.11+，运行前安装依赖。无需注册即可验证保存、重复运行和 CSV、Parquet 导出。
 
 ```sh
